@@ -12,9 +12,9 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* K9090
+* K9090 / slack: timohaka
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
