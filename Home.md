@@ -7,14 +7,14 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://openclipart.org/image/300px/svg_to_png/38449/58294main-The.Brain.in.Space-page-111-experiment-3d-2.png&disposition=attachment)
+![](https://s-media-cache-ak0.pinimg.com/736x/98/08/62/980862cdf5fa0b7f1df3602f0b0e37c7.jpg)
 
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* K9090
+* Versionumero 0.1
+* [Linkki vaatimusmäärittelyyn]()
 
 
 
