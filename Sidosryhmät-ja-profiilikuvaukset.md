@@ -18,11 +18,13 @@ Todennäköinen asiakas. Helppo opiskelija.
 
 Taidokas ATK:n käyttäjä ja harrastaja. Omistaa 2 kpl varsinaisia tietokoneita ja 6 kpl eri toimintoihin kohdennettua yhden piirin minitietokonetta.
 
+  
+  
 
 
 # Sidosryhmä 1 / Vaikea opiskelija
 
-![](http://i46.tinypic.com/2hqe994.gif)
+![](https://s-media-cache-ak0.pinimg.com/236x/99/2a/a3/992aa3021375addbe4c943c489a80c51.jpg)
 
   * Hra Ernesti Kokkerspanieli
   * 35 vuotias opiskelija. 
