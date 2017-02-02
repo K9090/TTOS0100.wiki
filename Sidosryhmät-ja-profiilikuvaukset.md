@@ -18,8 +18,8 @@ Todennäköinen asiakas. Helppo opiskelija.
 
 Taidokas ATK:n käyttäjä ja harrastaja. Omistaa 2 kpl varsinaisia tietokoneita ja 6 kpl eri toimintoihin kohdennettua yhden piirin minitietokonetta.
 
-  
-  
+
+----------------------------------------------------------------------------------------------------------------------
 
 
 # Sidosryhmä 1 / Vaikea opiskelija
