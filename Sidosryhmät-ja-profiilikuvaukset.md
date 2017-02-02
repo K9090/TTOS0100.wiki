@@ -3,7 +3,7 @@
 ![](http://i46.tinypic.com/2hqe994.gif)
 
   * Hra Taneli Toimelias
-  * 28 vuotias (helppo) opiskelija. 
+  * 28 vuotias opiskelija. 
   * Valmistui 10 vuotta sitten Mäntän ammattikoulusta ajoneuvoasentajaksi. Hukannut elämäänsä kehnojen palveluksessa jo vuosikymmenen, eikä aio moisella polulla enää jatkaa. Taneli opiskelee nyt kolmatta vuotta JAMK:ssa ja olisi aika paketoida opinnot.
 Hän asuu Muuramessa omakotitalossa, kihlattunsa elättämänä.
 
@@ -17,3 +17,25 @@ Todennäköinen asiakas. Helppo opiskelija.
 ### Välineet ja vehkeet:
 
 Taidokas ATK:n käyttäjä ja harrastaja. Omistaa 2 kpl varsinaisia tietokoneita ja 6 kpl eri toimintoihin kohdennettua yhden piirin minitietokonetta.
+
+
+
+# Sidosryhmä 1 / Vaikea opiskelija
+
+![](http://i46.tinypic.com/2hqe994.gif)
+
+  * Hra Ernesti Kokkerspanieli
+  * 35 vuotias opiskelija. 
+  * Valmistui 15 vuotta sitten Pirkanmaan yläasteelta 'elämämkolulaiseksi'. Hukannut pitkän pätkän elämäänsä erinäisten huimausaineiden parissa, mutta tahtoi lopulta tuottavaksi osaksi yhteiskuntaa. Ernesti on nyt ollut avoimen AMK:n kautta 6 vuotta opiskelijana ja hänkin on päässyt tilanteeseen jossa opinnäytetyön ensimmäistä versiota pitäisi palauttaa.
+Hän asuu 'sukulaisten' luona, eikä kerro kenellekään tarkemmin missä.
+
+  * Arvo: Hidas, vainoharhainen (ATK on saatanasta!)
+
+
+### Ryhmä/segmentti:
+
+Epätodennäköinen ja hankala asiakas. Vaikea opiskelija.
+
+### Välineet ja vehkeet:
+
+Vainoharhaisuudestaan johtuen, ei koske puhelimiin, tietokoneisiin, yms. sähköisiin kommunikointivälineisiin. Omistaa lähinnä vaatteita, muttei vehkeitä enää 8:aan vuoteen, kun huumevelat perittiin silloisten paikallisten marttojen toimesta.
