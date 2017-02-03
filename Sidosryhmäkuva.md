@@ -1,0 +1,1 @@
+![Sidosryhmakartta](https://github.com/K9090/TTOS0100/blob/master/sidosryhma_kartta.png)
