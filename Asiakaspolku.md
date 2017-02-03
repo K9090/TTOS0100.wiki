@@ -1,1 +1,0 @@
-![](https://github.com/K9090/TTOS0100/blob/master/Customer%20journey.png)
