@@ -28,7 +28,7 @@ Taidokas ATK:n käyttäjä ja harrastaja. Omistaa 2 kpl varsinaisia tietokoneita
 
   * Hra Ernesti Kokkerspanieli
   * 35 vuotias opiskelija. 
-  * Valmistui 15 vuotta sitten Pirkanmaan yläasteelta 'elämämkolulaiseksi'. Hukannut pitkän pätkän elämäänsä erinäisten huimausaineiden parissa, mutta tahtoi lopulta tuottavaksi osaksi yhteiskuntaa. Ernesti on nyt ollut avoimen AMK:n kautta 6 vuotta opiskelijana ja hänkin on päässyt tilanteeseen jossa opinnäytetyön ensimmäistä versiota pitäisi palauttaa.
+  * Valmistui 15 vuotta sitten Pirkanmaan yläasteelta 'elämämkolulaiseksi'. Hukannut pitkän pätkän elämäänsä erinäisten huimausaineiden parissa, mutta tahtoi lopulta tuottavaksi osaksi yhteiskuntaa. Ernesti on nyt ollut avoimen AMK:n kautta 6 vuotta tradenomi-opiskelijana ja hänkin on päässyt tilanteeseen jossa opinnäytetyön ensimmäistä versiota pitäisi palauttaa.
 Hän asuu 'sukulaisten' luona, eikä kerro kenellekään tarkemmin missä.
 
   * Arvo: Hidas, vainoharhainen (ATK on saatanasta!)
@@ -41,3 +41,46 @@ Epätodennäköinen ja hankala asiakas. Vaikea opiskelija.
 ### Välineet ja vehkeet:
 
 Vainoharhaisuudestaan johtuen, ei koske puhelimiin, tietokoneisiin, yms. sähköisiin kommunikointivälineisiin. Omistaa lähinnä vaatteita, muttei vehkeitä enää 8:aan vuoteen, kun huumevelat perittiin silloisten paikallisten marttojen toimesta.
+
+----------------------------------------------------------------------------------------------------------------------
+
+# Sidosryhmä 1 ja 2 / Vertaisarvioija
+
+![](http://br.web.img1.acsta.net/r_640_600/b_1_d6d6d6/medias/04/21/31/042131_ph6.jpg)
+
+  * Nti Oili Onnekas
+  * 25 vuotias opiskelija. 
+  * Valmistui Ylioppilaaksi 5 vuotta sitten Sastamalan lukiosta. Valmistuttuaan haki heti ammattikorkeakouluun agrologiksi, mutta pääsi vasta toisella yrittämällä sisään. Oili toimii vertaisarvioijana Tanelin opinnäytetyölle ja on aloittelemassa omaansakin. Oili on hyväntahtoinen ja mukava ihminen, muttei erityisen välkky.
+Asuu vanhempiensa omistamassa vuokrayksiössä Jyväskylän keskustassa.
+
+  * Arvo: Hieman hidas, avulias
+
+
+### Ryhmä/segmentti:
+
+Mahdollinen asiakas. Helppo vertaisarvioja.
+
+### Välineet ja vehkeet:
+
+Omaa aina uusimman puhelimen ja MacBookin, vanhempiensa varakkuuden ansiosta. Käyttää lähinnä facebookia ja nettiä kouluhommiin ja itsensä viihdytykseen.
+
+----------------------------------------------------------------------------------------------------------------------
+
+# Sidosryhmä 2 / 1. Arvioija
+
+![](http://br.web.img1.acsta.net/r_640_600/b_1_d6d6d6/medias/04/21/31/042131_ph6.jpg)
+
+  * Rva Jenna Jyrkkä
+  * 45 vuotias opettaja. 
+  * Toimii luonnontieteiden opettajana JAMKissa viidettätoista vuotta. Omaa rautaisen ammattitaidon ja rautaisen otteen opetukseen. Jenna toimii 1. arvioijana Tanelin opinnäytetyölle ja jopa hänkin odottaa Tanelin tuotosta varovaisen positiivisella asenteella. Jenna on yleiseltä elämänasenteeltaan varsin voimakkaasti oikeistolainen, eikä hänellä riitä myötätuntoa hitaammille ja heikommille yksilöille. 
+
+  * Arvo: Vahva tahto. Tuomari. Positiivisella sanalla painoa.
+
+
+### Ryhmä/segmentti:
+
+Todennäköinen asiakas arviojan näkökulmasta. Vaikea miellytettävä.
+
+### Välineet ja vehkeet:
+
+Pitäytyy vanhassa tekniikassa niin pitkään kun se vaan toimii. Voimakkaasta persoonastaan huolimatta hillitty henkilö,  eikä siis hajota kiukustuksissaan välineitään. Omaa riittävän tehokkaan tietokoneen netin käyttöön, mutta puhelin on edelleen mallia: "Mobiilinetti on juppeja varten!"
