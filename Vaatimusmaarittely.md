@@ -60,14 +60,18 @@ Vanhana ATK- onnistujana, Taneli ottaa ilomielin mahdollisuuden vastaan testata 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | 
+| REQ002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | 
+| REQ003 | Henkilön lisäämisestä lähtee sposti ko henkilölle | 
+| REQ004 | Henkilön lisäämisen jälkeen lähtee spostina linkki käyttäjälle, jota kautta itse järjestelmään pääsee | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
