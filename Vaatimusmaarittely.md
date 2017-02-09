@@ -67,7 +67,7 @@ Vanhana ATK- onnistujana, Taneli ottaa ilomielin mahdollisuuden vastaan testata 
 | Id | Vaatimuksen kuvaus |
 |:-:|:--|
 | NFU001 | Järjestelmän tulee toimia kaikilla yleisimmällä selaimilla | 
-| NFU002 | Kielivaihtoehtoina suomi ja englanti | 
+| NFU002 | Kielivaihtoehtoina suomi ja englanti (kukaan ei tykkää ruotsin kielestä) | 
 | NFU003 | Toimii väh. 200:n yhtaikaisen käyttäjän käyttäessä ohjelmaa | 
 | NFU004 | Toimii LAMP-stackin ulkopuolellakin | 
 | NFU005 | Ylläpito- ja päivitystoimet eivät katkaise käyttömahdollisuutta | 
