@@ -41,19 +41,6 @@ Vanhana ATK- onnistujana, Taneli ottaa ilomielin mahdollisuuden vastaan testata 
 ## Asiakaspolku (Customer Journey)
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 
@@ -62,61 +49,47 @@ Vanhana ATK- onnistujana, Taneli ottaa ilomielin mahdollisuuden vastaan testata 
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | 
-| REQ002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | 
-| REQ003 | Henkilön lisäämisestä lähtee sposti ko henkilölle | 
-| REQ004 | Henkilön lisäämisen jälkeen lähtee spostina linkki käyttäjälle, jota kautta itse järjestelmään pääsee | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| FUN001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | 
+| FUN002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | 
+| FUN003 | Henkilön lisäämisestä lähtee sposti ko henkilölle | 
+| FUN004 | Henkilön lisäämisen jälkeen lähtee spostina linkki käyttäjälle, jota kautta itse järjestelmään pääsee | 
+| FUN005 | Kun arviointi on tehty, siitä tulee kirjaus järjestelmään | 
+| FUN006 | Jos salasana syötetään väärin 3 kertaa 5 min sisään, ylläpitäjälle sposti | 
+| FUN007 | Jos salasana syötetään väärin 3 kertaa 5 min sisään, parin tunnin IP-banni | 
+| FUN008 | Toisen tunnuksilla ei voi kirjautua järjestelmään | 
+| FUN009 | Järjestelmän pitää pystyä hakemaan opiskelijan ID:n perusteella hänen loput tietonsa | 
+| FUN010 | Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston | 
+
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 
-### Suorituskyky? (Performance)
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|:-:|:-:|
+| NFU001 | Järjestelmän tulee toimia kaikilla yleisimmällä selaimilla | 
+| NFU002 | Kielivaihtoehtoina suomi ja englanti | 
+| NFU003 | Toimii väh. 200:n yhtaikaisen käyttäjän käyttäessä ohjelmaa | 
+| NFU004 | Toimii LAMP-stackin ulkopuolellakin | 
+| NFU005 | Ylläpito- ja päivitystoimet eivät katkaise käyttömahdollisuutta | 
+
+
+### Suorituskyky (Performance Requirements)
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
-### Luotettavuus?
+| PER001 | Opiskelijan tiedot tulee kirjautumisen yhteydessä löytyä ja kyetä näyttämään alle sekunnissa, olettaen etteivät nettiyhteydet takkua | 
+| PER002 | Arviointisivuston luomisen tulee tapahtua alle 3 sekunnin |
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
+### Tietoturva (Data Security Requirements)
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| SEC001 | Vain opinnäytetyön arvioijien tulee päästä tarkastelemaan dokumentteja | 
+| SEC002 | Yhteyden pitää olla salattu | 
+| SEC003 | Jos järjestelmässä ei tehdä mitään 15 min, järjestelmä kirjaa käyttäjän automaattisesti ulos | 
 
 
 ## Palvelu MockUp-prototyyppi
