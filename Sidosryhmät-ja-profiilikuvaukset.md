@@ -68,7 +68,7 @@ Omaa aina uusimman puhelimen ja MacBookin, vanhempiensa varakkuuden ansiosta. K�
 
 # Sidosryhmä 2 / 1. Arvioija
 
-![](http://br.web.img1.acsta.net/r_640_600/b_1_d6d6d6/medias/04/21/31/042131_ph6.jpg)
+![](http://theteachersdigest.com/wp-content/uploads/2014/11/Excessively-Strict-Teacher.png)
 
   * Rva Jenna Jyrkkä
   * 45 vuotias opettaja. 
