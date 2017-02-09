@@ -48,7 +48,7 @@ Vanhana ATK- onnistujana, Taneli ottaa ilomielin mahdollisuuden vastaan testata 
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:--|
 | FUN001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | 
 | FUN002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | 
 | FUN003 | Henkilön lisäämisestä lähtee sposti ko henkilölle | 
@@ -65,7 +65,7 @@ Vanhana ATK- onnistujana, Taneli ottaa ilomielin mahdollisuuden vastaan testata 
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:--|
 | NFU001 | Järjestelmän tulee toimia kaikilla yleisimmällä selaimilla | 
 | NFU002 | Kielivaihtoehtoina suomi ja englanti | 
 | NFU003 | Toimii väh. 200:n yhtaikaisen käyttäjän käyttäessä ohjelmaa | 
@@ -76,8 +76,8 @@ Vanhana ATK- onnistujana, Taneli ottaa ilomielin mahdollisuuden vastaan testata 
 ### Suorituskyky (Performance Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+| Id | Vaatimuksen kuvaus |
+|:-:|:--|
 | PER001 | Opiskelijan tiedot tulee kirjautumisen yhteydessä löytyä ja kyetä näyttämään alle sekunnissa, olettaen etteivät nettiyhteydet takkua | 
 | PER002 | Arviointisivuston luomisen tulee tapahtua alle 3 sekunnin |
 
@@ -85,8 +85,8 @@ Vanhana ATK- onnistujana, Taneli ottaa ilomielin mahdollisuuden vastaan testata 
 ### Tietoturva (Data Security Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+| Id | Vaatimuksen kuvaus |
+|:-:|:--|
 | SEC001 | Vain opinnäytetyön arvioijien tulee päästä tarkastelemaan dokumentteja | 
 | SEC002 | Yhteyden pitää olla salattu | 
 | SEC003 | Jos järjestelmässä ei tehdä mitään 15 min, järjestelmä kirjaa käyttäjän automaattisesti ulos | 
