@@ -29,14 +29,19 @@ Random Asshat yrittää kaapata tietoja TET-järjestelmästä puhtaasti kiksien 
 
 ### Käyttötapauksen kuvaus
 
-  1	Hyökkääjä pyrkii änkeämään järjestelmään, hienoilla kikoillaan. (1.1)
-  2	Järjestelmän kaikki yhteydet ovat salattu, eikä hyökkääjä saa minkäänlaista tartuntapintaa.
-  3	Hyökkääjä hermostuu ja heittää kumiankkansa seinään.
-  4   Hyökkääjä saa ankkajumalien vihan niskaansa ja menehtyy näppäimistön johtoon hirttyneenä.
+  1) Hyökkääjä pyrkii änkeämään järjestelmään, hienoilla kikoillaan. (1.1)
+
+  2) Järjestelmän kaikki yhteydet ovat salattu, eikä hyökkääjä saa minkäänlaista tartuntapintaa.
+
+  3) Hyökkääjä hermostuu ja heittää kumiankkansa seinään.
+
+  4) Hyökkääjä saa ankkajumalien vihan niskaansa ja menehtyy näppäimistön johtoon hirttyneenä.
+
 
 ### Poikkeukset
  
-  1.1	Hyökkääjä selviää sisään järjestelmään, tai niin hän luulee, mutta kumiankoilla on muita suunnitelmia...
+  1.1) Hyökkääjä selviää sisään järjestelmään, tai niin hän luulee, mutta kumiankoilla on muita suunnitelmia...
+
 	
 ### Lopputulos	
 
