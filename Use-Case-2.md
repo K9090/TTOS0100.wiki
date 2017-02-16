@@ -13,38 +13,41 @@ Random Asshat yrittää kaapata tietoja TET-järjestelmästä puhtaasti kiksien 
   * Hyökkäyksen sietotilanne
 	
 ### Käyttäjäroolit
-
-  * Opiskelija                  Luku- ja kirjoitusoikeudet
-  * Koulutusvastaava            Lukuoikeudet sekä oikeudet aktivoida uusi opiskelija-käyttäjä järjestelmään
-  * Arvioijat                   Lukuoikeudet
-  * Järjestelmän ylläpitäjä	Kaikki oikeudet
-  * Random Asshat               Ei todellakaan oikeuksia!
+| :-: | :-: |
+| Opiskelija |                 Luku- ja kirjoitusoikeudet |
+| Koulutusvastaava |           Lukuoikeudet sekä oikeudet aktivoida uusi opiskelija-käyttäjä järjestelmään |
+| Arvioijat |                  Lukuoikeudet |
+| Järjestelmän ylläpitäjä |    Kaikki oikeudet |
+| Random Asshat |              Ei todellakaan oikeuksia! |
 
 ### Esitiedot/ehdot	
 
-  * Random Asshatilla on perjantai-iltana tylsää ja liikaa energiajuomaa. Satunnainen hyökkäys johonkin palveluun urkintatarkoituksissa tuntuu hyvältä idealta.
+  * Random Asshatilla on perjantai-iltana tylsää ja liikaa energiajuomaa. Satunnainen hyökkäys johonkin palveluun urkintatarkoituksissa tuntuu hyvältä idealta. Voittajaksi selviää hyökkäys JAMK:in TET-palveluun.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Hyökkääjä pyrkii änkeämään järjestelmään, hienoilla kikoillaan.
-(P1)
-  * 2	Järjestelmän kaikki yhteydet ovat salattu, eikä hyökkääjä saa minkäänlaista tartuntapintaa.
-  * 3	Hyökkääjä hermostuu ja heittää kumiankkansa seinään.
-  * 4   Hyökkääjä saa ankkajumalien vihan niskaansa ja menehtyy näppäimistön johtoon hirttyneenä.
+  1	Hyökkääjä pyrkii änkeämään järjestelmään, hienoilla kikoillaan. (1.1)
+  2	Järjestelmän kaikki yhteydet ovat salattu, eikä hyökkääjä saa minkäänlaista tartuntapintaa.
+  3	Hyökkääjä hermostuu ja heittää kumiankkansa seinään.
+  4   Hyökkääjä saa ankkajumalien vihan niskaansa ja menehtyy näppäimistön johtoon hirttyneenä.
 
 ### Poikkeukset
  
-  * P1	Hyökkääjä selviää sisään järjestelmään, tai niin hän luulee, mutta kumiankoilla on muita suunnitelmia...
+  1.1	Hyökkääjä selviää sisään järjestelmään, tai niin hän luulee, mutta kumiankoilla on muita suunnitelmia...
 	
 ### Lopputulos	
 
 No more mr. Random Asshat.
 
 ### Muut vaatimukset
+| :-: | :-: |
+| FUN006 |	Jos salasana syötetään väärin 3 kertaa 5 min sisään, ylläpitäjälle sposti |
 
+| FUN007 |	Jos salasana syötetään väärin 3 kertaa 5 min sisään, parin tunnin IP-banni |
 
+| FUN008 |	Toisen tunnuksilla ei voi kirjautua järjestelmään |
 
-SEC002 Yhteyden pitää olla salattu
+| SEC002 |      Yhteyden pitää olla salattu |
 
 
 ### Käyttötiheys
