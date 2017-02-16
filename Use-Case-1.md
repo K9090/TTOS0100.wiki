@@ -26,22 +26,22 @@ Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestel
 
 ### Käyttötapauksen kuvaus
 
-1 Opiskelija saa koulun sähköpostiinsa linkin, josta pääsee rekisteröimään TET-järjestelmän käyttäjäksi.
+1) Opiskelija saa koulun sähköpostiinsa linkin, josta pääsee rekisteröimään TET-järjestelmän käyttäjäksi.
 
-2 Opiskelijalle on varattu oma opiskelijatunnus käyttötunnukseksi järjestelmään ja hän luo salasanan.
+2) Opiskelijalle on varattu oma opiskelijatunnus käyttötunnukseksi järjestelmään ja hän luo salasanan.
 
-3 Opiskelijalle esitetään seuraavalla sivulla hänen tietonsa ja hän vahvistaa ne oikeiksi. (3.1)
+3) Opiskelijalle esitetään seuraavalla sivulla hänen tietonsa ja hän vahvistaa ne oikeiksi. (3.1)
 
-4 Opiskelija lataa opinnäytetyönsä järjestelmään. (4.1)
+4) Opiskelija lataa opinnäytetyönsä järjestelmään. (4.1)
 
-5 Opiskelija saa ilmoituksen onnistuneesta latauksesta ja sidosryhmille lähetetyistä ilmoituksista.
+5) Opiskelija saa ilmoituksen onnistuneesta latauksesta ja sidosryhmille lähetetyistä ilmoituksista.
 
 
 ### Poikkeukset
  
-  3.1	Opiskelijan tiedoissa on häikkää, hän muokkaa niitä vahvistusruudussa ja tallentaa/vahvistaa ne.
+  3.1)	Opiskelijan tiedoissa on häikkää, hän muokkaa niitä vahvistusruudussa ja tallentaa/vahvistaa ne.
 
-  4.1   Latauksessa ilmenee ongelmia. Järjestelmä ilmoittaa epäonnistuneesta latauksesta ja neuvoo palaamaan edelliselle sivulle ja kokeilemaan uudelleen.
+  4.1)  Latauksessa ilmenee ongelmia. Järjestelmä ilmoittaa epäonnistuneesta latauksesta ja neuvoo palaamaan edelliselle sivulle ja kokeilemaan uudelleen.
 
 	
 ### Lopputulos	
