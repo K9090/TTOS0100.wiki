@@ -6,8 +6,9 @@ Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestel
 ![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
 
 
-### Laatija  Hakamäki Timo
+### Laatija
 
+  * Tehnyt: Hakamäki Timo
   * 16.2.2017 / v0.1
   * Tunnusten luonti ja sisään kirjautuminen
 	
