@@ -13,11 +13,12 @@ Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestel
   * Tunnusten luonti ja sisään kirjautuminen
 	
 ### Käyttäjäroolit
-
-  * Opiskelija                  Luku- ja kirjoitusoikeudet
-  * Koulutusvastaava            Lukuoikeudet sekä oikeudet aktivoida uusi opiskelija-käyttäjä järjestelmään
-  * Arvioijat                   Lukuoikeudet
-  * Järjestelmän ylläpitäjä	Kaikki oikeudet
+| Roolit | Oikeudet |
+|:-:|:--|
+| Opiskelija | Luku- ja kirjoitusoikeudet |
+| Koulutusvastaava | Lukuoikeudet sekä oikeudet aktivoida uusi opiskelija-käyttäjä järjestelmään |
+| Arvioijat | Lukuoikeudet |
+| Järjestelmän ylläpitäjä | Kaikki oikeudet |
 
 ### Esitiedot/ehdot	
 
@@ -43,17 +44,13 @@ Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestel
 Ketjun päätteeksi opiskelijan opinnäytetyö löytyy TET-järjestelmästä, kaikkien kyseisen työn kanssa tekemisissä olevien henkilöiden luettavissa ja arvosteltavissa.
 
 ### Muut vaatimukset
-
-PER001 Opiskelijan tiedot tulee kirjautumisen yhteydessä löytyä ja kyetä näyttämään alle sekunnissa, olettaen etteivät nettiyhteydet takkua
-
-PER002 Arviointisivuston luomisen tulee tapahtua alle 3 sekunnin
-
-
-SEC001 Vain opinnäytetyön arvioijien tulee päästä tarkastelemaan dokumentteja
-
-SEC002 Yhteyden pitää olla salattu
-
-SEC003 Jos järjestelmässä ei tehdä mitään 15 min, järjestelmä kirjaa käyttäjän automaattisesti ulos
+| Vaatimustunnus | Vaatimuksen kuvaus |
+|:-:|:--|
+| PER001 | Opiskelijan tiedot tulee kirjautumisen yhteydessä löytyä ja kyetä näyttämään alle sekunnissa, olettaen etteivät nettiyhteydet takkua |
+| PER002 | Arviointisivuston luomisen tulee tapahtua alle 3 sekunnin |
+| SEC001 | Vain opinnäytetyön arvioijien tulee päästä tarkastelemaan dokumentteja |
+| SEC002 | Yhteyden pitää olla salattu |
+| SEC003 | Jos järjestelmässä ei tehdä mitään 15 min, järjestelmä kirjaa käyttäjän automaattisesti ulos |
 
 
 ### Käyttötiheys
