@@ -42,12 +42,14 @@ Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestel
 
 Ketjun päätteeksi opiskelijan opinnäytetyö löytyy TET-järjestelmästä, kaikkien kyseisen työn kanssa tekemisissä olevien henkilöiden luettavissa ja arvosteltavissa.
 
-Muut vaatimukset
-- Opiskelijan tiedot tulee kirjautumisen yhteydessä löytyä ja kyetä näyttämään alle sekunnissa, olettaen etteivät nettiyhteydet takkua
-- Arviointisivuston luomisen tulee tapahtua alle 3 sekunnin
-- Vain opinnäytetyön arvioijien tulee päästä tarkastelemaan dokumentteja
-- Yhteyden pitää olla salattu
-- Jos järjestelmässä ei tehdä mitään 15 min, järjestelmä kirjaa käyttäjän automaattisesti ulos
+### Muut vaatimukset
+
+PER001 Opiskelijan tiedot tulee kirjautumisen yhteydessä löytyä ja kyetä näyttämään alle sekunnissa, olettaen etteivät nettiyhteydet takkua
+PER002 Arviointisivuston luomisen tulee tapahtua alle 3 sekunnin
+
+SEC001 Vain opinnäytetyön arvioijien tulee päästä tarkastelemaan dokumentteja
+SEC002 Yhteyden pitää olla salattu
+SEC003 Jos järjestelmässä ei tehdä mitään 15 min, järjestelmä kirjaa käyttäjän automaattisesti ulos
 
 
 ### Käyttötiheys
