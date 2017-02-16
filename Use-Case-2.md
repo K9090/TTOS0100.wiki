@@ -14,6 +14,9 @@ Random Asshat yrittää kaapata tietoja TET-järjestelmästä puhtaasti kiksien 
 	
 ### Käyttäjäroolit
 
+| Roolit | Oikeudet |
+|:-:|:--|
+
 | Opiskelija |                 Luku- ja kirjoitusoikeudet |
 
 | Koulutusvastaava |           Lukuoikeudet sekä oikeudet aktivoida uusi opiskelija-käyttäjä järjestelmään |
