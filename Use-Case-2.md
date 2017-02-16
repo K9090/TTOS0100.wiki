@@ -43,13 +43,11 @@ Random Asshat yrittää kaapata tietoja TET-järjestelmästä puhtaasti kiksien 
 No more mr. Random Asshat.
 
 ### Muut vaatimukset
-
+| Vaatimustunnus | Vaatimuksen kuvaus |
+|:-:|:--|
 | FUN006 |	Jos salasana syötetään väärin 3 kertaa 5 min sisään, ylläpitäjälle sposti |
-
 | FUN007 |	Jos salasana syötetään väärin 3 kertaa 5 min sisään, parin tunnin IP-banni |
-
 | FUN008 |	Toisen tunnuksilla ei voi kirjautua järjestelmään |
-
 | SEC002 |      Yhteyden pitää olla salattu |
 
 
