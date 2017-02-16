@@ -16,16 +16,11 @@ Random Asshat yrittää kaapata tietoja TET-järjestelmästä puhtaasti kiksien 
 
 | Roolit | Oikeudet |
 |:-:|:--|
-
-| Opiskelija |                 Luku- ja kirjoitusoikeudet |
-
-| Koulutusvastaava |           Lukuoikeudet sekä oikeudet aktivoida uusi opiskelija-käyttäjä järjestelmään |
-
-| Arvioijat |                  Lukuoikeudet |
-
-| Järjestelmän ylläpitäjä |    Kaikki oikeudet |
-
-| Random Asshat |              Ei todellakaan oikeuksia! |
+| Opiskelija | Luku- ja kirjoitusoikeudet |
+| Koulutusvastaava | Lukuoikeudet sekä oikeudet aktivoida uusi opiskelija-käyttäjä järjestelmään |
+| Arvioijat | Lukuoikeudet |
+| Järjestelmän ylläpitäjä | Kaikki oikeudet |
+| Random Asshat | Ei todellakaan oikeuksia! |
 
 
 ### Esitiedot/ehdot	
