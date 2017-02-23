@@ -1,6 +1,6 @@
 ## Ensimmäinen kirjautuminen TET- palveluun
 
-Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestelmään.
+Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestelmään sekä lataa järjestelmään tuotoksensa.
 
 
 ![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
@@ -32,7 +32,7 @@ Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestel
 
 3) Opiskelijalle esitetään seuraavalla sivulla hänen tietonsa ja hän vahvistaa ne oikeiksi. (3.1)
 
-4) Opiskelija lataa opinnäytetyönsä järjestelmään. (4.1)
+4) Opiskelija lataa opinnäytetyönsä järjestelmään, raahaamalla ks. tiedoston 'Upload'-alueen päälle ja vahvistaa 'Jep'-napilla lataamisen. (4.1)
 
 5) Opiskelija saa ilmoituksen onnistuneesta latauksesta ja sidosryhmille lähetetyistä ilmoituksista.
 
