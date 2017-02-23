@@ -89,7 +89,7 @@ Pitäytyy vanhassa tekniikassa niin pitkään kun se vaan toimii. Voimakkaasta p
 
 # Sidosryhmä 2 / 2. Arvioija
 
-![](http://theteachersdigest.com/wp-content/uploads/2014/11/Excessively-Strict-Teacher.png)
+![](http://www.karneval-universe.de/out/pictures/master/product/1/hippi_afro_peruecke_mit_bart-hippi_afro_peruecke_hippi_peruecke_afroperuecke_faschings_peruecke_karnevals_peruecke_afro_wig-19840.jpg)
 
   * Hra Urpo Turpo
   * 34 vuotias opettaja. 
