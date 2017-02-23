@@ -84,3 +84,24 @@ Todennäköinen asiakas arviojan näkökulmasta. Vaikea miellytettävä.
 ### Välineet ja vehkeet:
 
 Pitäytyy vanhassa tekniikassa niin pitkään kun se vaan toimii. Voimakkaasta persoonastaan huolimatta hillitty henkilö,  eikä siis hajota kiukustuksissaan välineitään. Omaa riittävän tehokkaan tietokoneen netin käyttöön, mutta puhelin on edelleen mallia: "Mobiilinetti on juppeja varten!"
+
+----------------------------------------------------------------------------------------------------------------------
+
+# Sidosryhmä 2 / 2. Arvioija
+
+![](http://theteachersdigest.com/wp-content/uploads/2014/11/Excessively-Strict-Teacher.png)
+
+  * Hra Urpo Turpo
+  * 34 vuotias opettaja. 
+  * Toimii hyvinvoinnin opettajana JAMKissa ensimmäistä vuotta. Keltanokka opettajana, mutta parantaa jatkuvasti osaamistaan. Överi-idealisti, jolle maailma on auki ja kaikkia ja kaikkea kuuluu rakastaa ja ymmärtää. Urpo uskoo yli-luonnollisuuksiin, muttei sentään kuulu mihinkään lahkoihin.
+
+  * Arvo: 'Suvakki'. Hippi.
+
+
+### Ryhmä/segmentti:
+
+Todennäköinen asiakas arviojan näkökulmasta. Helppo miellyttää.
+
+### Välineet ja vehkeet:
+
+Applen nimeen vannova elämäntapaintiaani. Luulee olevansa pätevä ATK:nsa kanssa, mutta oikeasti joutuu pyytämään apua suojatien ylitykseen internetin kärrypoluillakin. Löytyy läppäriä, luuria ja tablettia.
