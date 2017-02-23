@@ -1,4 +1,4 @@
-# Vaatimusmäärittely
+# Etusivu
 
 
 ## Sisällysluettelo
@@ -19,11 +19,11 @@
 
 ## Johdatus
 Alku jollekin kauniille!
-Eli tuotteelle joka nopeuttaa opinnäytetöiden liikuttelua eri henkilöiden välillä ja arvostelua.
+Eli tuotteelle joka nopeuttaa opinnäytetöiden liikuttelua ja arvostelua kaikilla sidosryhmilla.
 
 ### Palvelukuvaus
 
-Vaatimusmäärittely tuotteeseen Theses Evaluation Tool.
+Vaatimusmäärittely tuotteeseen 'Theses Evaluation Tool'.
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -32,16 +32,6 @@ Saharinen Karo. Velho
 ### Vaatimusmäärittelyn toimittaja
 
 Hakamäki Timo. Opiskelija
-
-## Asiakastarina
-
-Opiskelija Taneli Touhukas on saanut opinnäytetyönsä aiheesta x valmiiksi ja hänen täytyisi aloittaa 'opparin palloittelu'. Hänen onnekseen on juuri tänä vuonna otettu käyttöön järjestelmä, joka sallii palautuksen ja arvionnin web-sovelluksen kautta.
-Vanhana ATK- onnistujana, Taneli ottaa ilomielin mahdollisuuden vastaan testata tällaista järjestelmää ja tuuppaa dokumenttinsa sovelluksen inboxiin. Tämän Taneli luonnollisesti pystyy tekemään vasta, kun hänet on vahvasti tunnistettu, eli pankkitunnuksilla. Taneli ymmärtää että moinen varmistus on tarpeen, jottei kuka tahansa munaton apina pääse esiintymään toisena ja aiheuttamaan sekaannusta ja meihemiä järjestelmässä.
-
-## Asiakaspolku (Customer Journey)
-
-
-## Yleiset käyttötapaukset (General Use Cases)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
