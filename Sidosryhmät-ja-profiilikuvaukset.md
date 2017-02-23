@@ -44,7 +44,7 @@ Vainoharhaisuudestaan johtuen, ei koske puhelimiin, tietokoneisiin, yms. sähkö
 
 ----------------------------------------------------------------------------------------------------------------------
 
-# Sidosryhmä 1 ja 2 / Vertaisarvioija
+# Sidosryhmä 1 ja 3 / Vertaisarvioija
 
 ![](http://br.web.img1.acsta.net/r_640_600/b_1_d6d6d6/medias/04/21/31/042131_ph6.jpg)
 
@@ -66,7 +66,7 @@ Omaa aina uusimman puhelimen ja MacBookin, vanhempiensa varakkuuden ansiosta. K�
 
 ----------------------------------------------------------------------------------------------------------------------
 
-# Sidosryhmä 2 / 1. Arvioija
+# Sidosryhmä 3 / 1. Arvioija
 
 ![](http://theteachersdigest.com/wp-content/uploads/2014/11/Excessively-Strict-Teacher.png)
 
@@ -87,7 +87,7 @@ Pitäytyy vanhassa tekniikassa niin pitkään kun se vaan toimii. Voimakkaasta p
 
 ----------------------------------------------------------------------------------------------------------------------
 
-# Sidosryhmä 2 / 2. Arvioija
+# Sidosryhmä 3 / 2. Arvioija
 
 ![](http://www.karneval-universe.de/out/pictures/master/product/1/hippi_afro_peruecke_mit_bart-hippi_afro_peruecke_hippi_peruecke_afroperuecke_faschings_peruecke_karnevals_peruecke_afro_wig-19840.jpg)
 
@@ -108,7 +108,7 @@ Applen nimeen vannova elämäntapaintiaani. Luulee olevansa pätevä ATK:nsa kan
 
 ----------------------------------------------------------------------------------------------------------------------
 
-# Sidosryhmä 3 / Hyökkääjä
+# Sidosryhmä Kakkapää / Hyökkääjä
 
 ![](https://i.ytimg.com/vi/KEkrWRHCDQU/sddefault.jpg)
 
