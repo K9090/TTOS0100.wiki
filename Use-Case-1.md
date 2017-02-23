@@ -3,9 +3,6 @@
 Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestelmään sekä lataa järjestelmään tuotoksensa.
 
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
-
-
 ### Laatija
 
   * Tehnyt: Hakamäki Timo
