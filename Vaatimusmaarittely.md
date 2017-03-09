@@ -10,7 +10,7 @@
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
+* [Palvelu MockUp](MockUp-prototyyppi)
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
@@ -87,8 +87,8 @@ Hakamäki Timo. Opiskelija
 | SEC003 | Jos järjestelmässä ei tehdä mitään 15 min, järjestelmä kirjaa käyttäjän automaattisesti ulos | 
 
 
-## Palvelu MockUp-prototyyppi
-
+## MockUp-prototyyppi
+[Linkki prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF8ydVpuU29VRzFGNWh4enY4R3dJcm9xS3M1dGJ4U1MwMw==)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
