@@ -1,4 +1,4 @@
-# Vaatimusmäärittely
+****# Vaatimusmäärittely
 
 
 ## Sisällysluettelo
@@ -7,7 +7,6 @@
 * [Asiakastarina](Asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](Profiilikuvaukset)
 * [Sidosryhmäkuva](Sidosryhmakuva)
-* [Asiakaspolku]()
 * [MockUp](MockUp)
 * [Tärkeimmät ominaisuudet]()
 
