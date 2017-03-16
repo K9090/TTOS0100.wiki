@@ -5,7 +5,6 @@
 
 * [Asiakaspolku](Asiakaspolku)
 * [Asiakastarina](Asiakastarina)
-* [Profiili 1](Profiili 1)
 * [Sidosryhmäkuva](Sidosryhmakuva)
 * [MockUp](MockUp)
 * [Tärkeimmät ominaisuudet]()
@@ -26,6 +25,15 @@ Saharinen Karo. Velho
 
 Hakamäki Timo. Opiskelija
 
+### Asiakasprofiilit
+
+* [Profiili 1](https://github.com/K9090/TTOS0100/wiki/Profiili-1)
+* [Profiili 2](https://github.com/K9090/TTOS0100/wiki/Profiili-2)
+* [Profiili 3](https://github.com/K9090/TTOS0100/wiki/Profiili-3)
+* [Profiili 4](https://github.com/K9090/TTOS0100/wiki/Profiili-4)
+* [Profiili 5](https://github.com/K9090/TTOS0100/wiki/Profiili-5)
+* [Profiili 6](https://github.com/K9090/TTOS0100/wiki/Profiili-6)
+
 ### Käyttötapaukset
 
 ![Use cases](https://github.com/K9090/TTOS0100/blob/master/Use_Case.PNG)
@@ -34,7 +42,7 @@ Hakamäki Timo. Opiskelija
 
 [Hyökkäys](https://github.com/K9090/TTOS0100/wiki/Use-Case-2)
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+### Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
 | Id | Vaatimuksen kuvaus |
@@ -51,7 +59,7 @@ Hakamäki Timo. Opiskelija
 | FUN010 | Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston | 
 
 
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+### Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 
 | Id | Vaatimuksen kuvaus |
@@ -82,6 +90,6 @@ Hakamäki Timo. Opiskelija
 | SEC003 | Jos järjestelmässä ei tehdä mitään 15 min, järjestelmä kirjaa käyttäjän automaattisesti ulos | 
 
 
-## MockUp-prototyyppi
+### MockUp-prototyyppi
 [Linkki prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF8ydVpuU29VRzFGNWh4enY4R3dJcm9xS3M1dGJ4U1MwMw==)
 
