@@ -26,6 +26,8 @@ Saharinen Karo. Velho
 
 Hakamäki Timo. Opiskelija
 
+### Käyttötapaukset
+
 ![Use cases](https://github.com/K9090/TTOS0100/blob/master/Use_Case.PNG)
 
 [Ensimmäinen kirjautumuminen](https://github.com/K9090/TTOS0100/wiki/Use-Case-1)
