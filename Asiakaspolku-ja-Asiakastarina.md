@@ -9,7 +9,7 @@ Polku alkaa siitä, kun opiskelija on jo saanut opinnäytetyönsä arviointivalm
 
 Tarinamme sankari, (helppo) opiskelija Taneli on saanut opinnäytetyönsä, uraauurtavan yleisen tekoälyn, valmiiksi. Taneli on toiveikas koulutusvastaavan siivilän läpäisystä näin ensiyrittämällä. Taneli on sentään onnistuja. Hän syöttää käyttäjätilinsä, opinnäytetyönsä kirjallisen osion TET (Theses Evaluation Tool) -verkkopalvelun inboxiin ja työstää itsearviointinsa.
 
-## Asiakastarinan pimeä puoli
+## Asiakastarinan toinen puoli
 
 Koulutusvastaava (olkoon nimensä Ossi Omenankukka) saa ilmoituksen sähköpostiinsa verkkopalveluun syötetystä uudesta opparista. Ossi lähtee silmät kiiluen kohti työpistettään; hän saisi pian taas käyttää valtaa!
 
