@@ -28,9 +28,9 @@ Hakamäki Timo. Opiskelija
 
 ![Use cases](https://github.com/K9090/TTOS0100/blob/master/Use_Case.PNG)
 
-[Ensimmäinen kirjautumuminen](Use case 1)
+[Ensimmäinen kirjautumuminen](Use Case 1)
 
-[Hyökkäys](Use case 2)
+[Hyökkäys](Use Case 2)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
