@@ -36,9 +36,9 @@ Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestel
 
 ### Poikkeukset
  
-  3.1)	Opiskelijan tiedoissa on häikkää, hän muokkaa niitä vahvistusruudussa ja tallentaa/vahvistaa ne.
+3.1)  Opiskelijan tiedoissa on häikkää, hän muokkaa niitä vahvistusruudussa ja tallentaa/vahvistaa ne.
 
-  4.1)  Latauksessa ilmenee ongelmia. Järjestelmä ilmoittaa epäonnistuneesta latauksesta ja neuvoo palaamaan edelliselle sivulle ja kokeilemaan uudelleen.
+4.1)  Latauksessa ilmenee ongelmia. Järjestelmä ilmoittaa epäonnistuneesta latauksesta ja neuvoo palaamaan edelliselle sivulle ja kokeilemaan uudelleen.
 
 	
 ### Lopputulos	
