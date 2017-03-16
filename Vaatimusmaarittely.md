@@ -5,7 +5,7 @@
 
 * [Asiakaspolku](Asiakaspolku)
 * [Asiakastarina](Asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](Profiilikuvaukset)
+* [Profiili 1](Profiili 1)
 * [Sidosryhmäkuva](Sidosryhmakuva)
 * [MockUp](MockUp)
 * [Tärkeimmät ominaisuudet]()
