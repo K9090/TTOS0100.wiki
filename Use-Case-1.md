@@ -25,7 +25,7 @@ Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestel
 
 1) Opiskelija saa koulun sähköpostiinsa linkin, josta pääsee rekisteröimään TET-järjestelmän käyttäjäksi.
 
-2) Opiskelijalle on varattu oma opiskelijatunnus käyttötunnukseksi järjestelmään ja hän luo salasanan.
+2) Opiskelijalle on varattu oma opiskelijatunnus käyttötunnukseksi järjestelmään ja hän luo itselleen salasanan.
 
 3) Opiskelijalle esitetään seuraavalla sivulla hänen tietonsa ja hän vahvistaa ne oikeiksi. (3.1)
 
@@ -57,5 +57,5 @@ Ketjun päätteeksi opiskelijan opinnäytetyö löytyy TET-järjestelmästä, ka
 
 ### Käyttötiheys
 
-- n.200 kertaa kuukaudessa.
+- n. 200 kertaa kuukaudessa.
 
