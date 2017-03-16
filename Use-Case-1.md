@@ -27,9 +27,9 @@ Opiskelija-käyttäjä luo tunnukset ja kirjautuu ensimmäisen kerran järjestel
 
 2) Opiskelijalle on varattu oma opiskelijatunnus käyttötunnukseksi järjestelmään ja hän luo itselleen salasanan.
 
-3) Opiskelijalle esitetään seuraavalla sivulla hänen tietonsa ja hän vahvistaa ne oikeiksi. (3.1)
+3) Opiskelijalle esitetään seuraavalla sivulla hänen tietonsa ja hän vahvistaa ne oikeiksi. (3 POIKKEUS)
 
-4) Opiskelija lataa opinnäytetyönsä järjestelmään, raahaamalla ks. tiedoston 'Upload'-alueen päälle ja vahvistaa 'Jep'-napilla lataamisen. (4.1)
+4) Opiskelija lataa opinnäytetyönsä järjestelmään, raahaamalla ks. tiedoston 'Upload'-alueen päälle ja vahvistaa 'Jep'-napilla lataamisen. (4 POIKKEUS)
 
 5) Opiskelija saa ilmoituksen onnistuneesta latauksesta ja sidosryhmille lähetetyistä ilmoituksista.
 
