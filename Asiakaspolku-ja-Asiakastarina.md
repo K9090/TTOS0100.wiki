@@ -1,11 +1,11 @@
-#Asiakaspolku
+# Asiakaspolku
 
 Polku alkaa siitä, kun opiskelija on jo saanut opinnäytetyönsä arviointivalmiuteen.
 
 ![Customer journeymap](https://github.com/K9090/TTOS0100/blob/master/Customer%20journey.png)
 
 
-#Asiakastarina
+# Asiakastarina
 
 Tarinamme sankari, (helppo) opiskelija Taneli on saanut opinnäytetyönsä, uraauurtavan yleisen tekoälyn, valmiiksi. Taneli on toiveikas koulutusvastaavan siivilän läpäisystä näin ensiyrittämällä. Taneli on sentään onnistuja ja syöttää, pankkitunnuksien varmistaman käyttäjätilinsä turvin, opinnäytetyönsä kirjallisen osion TET (Theses Evaluation Tool) -verkkopalvelun inboxiin.
 
