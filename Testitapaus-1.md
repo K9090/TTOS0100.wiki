@@ -1,0 +1,1 @@
+# Opiskelijan käyttäjätunnusten aktivointi
