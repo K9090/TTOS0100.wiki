@@ -16,4 +16,4 @@ Arviointisivusto on lähtökohtaisesti suomenkielinen. Kielen voi halutessaan va
 
 | Testi | Testin lähde |
 |:-:|:--|
-| Käyttökielen vaihtaminen | Käyttökielen vaihto, vaatimus NFU002 |
+| [Käyttökielen vaihtaminen](https://github.com/K9090/TTOS0100/wiki/Testitapaus-3) | Käyttökielen vaihto, vaatimus NFU002 |
