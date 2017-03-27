@@ -15,4 +15,5 @@ Arviointisivusto on lähtökohtaisesti suomenkielinen. Kielen voi halutessaan va
 ## Ominaisuuteen liittyvät testitapaukset
 
 | Testi | Testin lähde |
+|:-:|:--|
 | Käyttökielen vaihtaminen | Käyttökielen vaihto, vaatimus NFU002 |
