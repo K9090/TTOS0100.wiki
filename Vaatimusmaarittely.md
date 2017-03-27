@@ -38,12 +38,11 @@ Hakamäki Timo. Opiskelija
 
 ![Use cases](https://github.com/K9090/TTOS0100/blob/master/Use_Case.PNG)
 
-[Ensimmäinen kirjautumuminen](https://github.com/K9090/TTOS0100/wiki/Use-Case-1)
+[Ensimmäinen kirjautuminen](https://github.com/K9090/TTOS0100/wiki/Use-Case-1)
 
 [Hyökkäys](https://github.com/K9090/TTOS0100/wiki/Use-Case-2)
 
 ### Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:--|
@@ -61,7 +60,6 @@ Hakamäki Timo. Opiskelija
 
 ### Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
 | Id | Vaatimuksen kuvaus |
 |:-:|:--|
 | NFU001 | Järjestelmän tulee toimia kaikilla yleisimmällä selaimilla | 
@@ -73,7 +71,6 @@ Hakamäki Timo. Opiskelija
 
 ### Suorituskyky (Performance Requirements)
 
-
 | Id | Vaatimuksen kuvaus |
 |:-:|:--|
 | PER001 | Opiskelijan tiedot tulee kirjautumisen yhteydessä löytyä ja kyetä näyttämään alle sekunnissa, olettaen etteivät nettiyhteydet takkua | 
@@ -82,12 +79,18 @@ Hakamäki Timo. Opiskelija
 
 ### Tietoturva (Data Security Requirements)
 
-
 | Id | Vaatimuksen kuvaus |
 |:-:|:--|
 | SEC001 | Vain opinnäytetyön arvioijien tulee päästä tarkastelemaan dokumentteja | 
 | SEC002 | Yhteyden pitää olla salattu | 
 | SEC003 | Jos järjestelmässä ei tehdä mitään 15 min, järjestelmä kirjaa käyttäjän automaattisesti ulos | 
+
+### Keskeisimmät ominaisuudet
+
+
+
+### Testitapaukset
+
 
 
 ### MockUp-prototyyppi
