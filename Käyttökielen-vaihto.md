@@ -1,8 +1,10 @@
-# Kuvaus
+# Ominaisuus Käyttökielen vaihto
+
+## Kuvaus
 
 Arviointisivusto on lähtökohtaisesti suomenkielinen. Kielen voi halutessaan vaihtaa englanniksi (kuka ruotsia kaipaa).
 
-## Käyttäjätarinat
+## Mahdolliset käyttäjätarinat (User Storys)
 
 * Käyttäjänä (opiskelija, arvioija) tahdon voida käyttää sivustoa suomeksi tai englanniksi, ilman että käytettävyys muuttuu.
 * Ylläpitäjänä haluan, että kielen vaihdos ei vaikuta sivuston tai tietokannan toimivuuteen eikä ylläpidettävyyteen.
