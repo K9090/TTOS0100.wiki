@@ -87,11 +87,17 @@ Hakamäki Timo. Opiskelija
 
 ### Keskeisimmät ominaisuudet
 
-
+* [Kirjautuminen](https://github.com/K9090/TTOS0100/wiki/Kirjautuminen)
+* [Käyttökielen vaihto](https://github.com/K9090/TTOS0100/wiki/K%C3%A4ytt%C3%B6kielen-vaihto)
+* [Suojaus](https://github.com/K9090/TTOS0100/wiki/Suojaus)
 
 ### Testitapaukset
 
-
+1. [Murtautuminen järjestelmään](https://github.com/K9090/TTOS0100/wiki/Testitapaus-1)
+2. [Kirjautuminen TET-järjestelmään](https://github.com/K9090/TTOS0100/wiki/Testitapaus-2)
+3. [Käyttökielen vaihtaminen](https://github.com/K9090/TTOS0100/wiki/Testitapaus-3)
+4. [Tietojen lataaminen palvelimelle]](https://github.com/K9090/TTOS0100/wiki/Testitapaus-4)
+5. [Palvelun käyttö eri selaimilla](https://github.com/K9090/TTOS0100/wiki/Testitapaus-5)
 
 ### MockUp-prototyyppi
 [Linkki prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF8ydVpuU29VRzFGNWh4enY4R3dJcm9xS3M1dGJ4U1MwMw==)
