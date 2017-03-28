@@ -1,1 +1,1 @@
-# Opiskelijan käyttäjätunnusten aktivointi
+# Murtautuminen järjestelmään
