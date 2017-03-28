@@ -49,7 +49,7 @@ Toista seuraavat testiaskeleet
 
 ### Huomioitava testin aikana
 
- * *Huomioi:* 
+ * *Huomioi:* Kaikki sivut, mukaanlukien latauksen tai arvioinnin epäonnistumisesta raportoiva sivu, tulee tarkastaa.
 
 ### Testin lopputilanne (End-State)
 
