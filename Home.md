@@ -9,7 +9,7 @@ TTOS0100 Kurssin harjoitustyö HT1
 ### Tiedot
 
 * K9090 / slack: timohaka
-* Versionumero 0.1
+* Versionumero 0.9
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
