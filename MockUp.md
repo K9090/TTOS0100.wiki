@@ -8,3 +8,4 @@
 
 - Ikkuna yhteenvedolle itsearvioinnin jälkeen.
 - Kommenttikenttä saateviestiä varten, opinnäytetyön latauksen yhteyteen.
+- Käyttökielen vaihtonamiskat.
