@@ -11,7 +11,7 @@
 
 ### Ryhmä/segmentti:
 
-Todennäköinen asiakas arvioijan näkökulmasta. Vaikea miellytettävä.
+Todennäköinen asiakas arvioijan tai koulutusvastaavan näkökulmasta. Vaikea miellytettävä.
 
 ### Välineet ja vehkeet:
 
