@@ -4,7 +4,7 @@
 
   * Rva Jenna Jyrkkä
   * 45 vuotias opettaja. 
-  * Toimii luonnontieteiden opettajana JAMKissa viidettätoista vuotta. Omaa rautaisen ammattitaidon ja rautaisen otteen opetukseen. Jenna toimii 1. arvioijana Tanelin opinnäytetyölle ja jopa hänkin odottaa Tanelin tuotosta varovaisen positiivisella asenteella. Jenna on yleiseltä elämänasenteeltaan varsin voimakkaasti oikeistolainen, eikä hänellä riitä myötätuntoa hitaammille ja heikommille yksilöille. 
+  * Toimii luonnontieteiden opettajana JAMKissa viidettätoista vuotta. Omaa rautaisen ammattitaidon ja rautaisen otteen opetukseen. Jenna toimii koulutusvastaavana, mutta myös 1. arvioijana Tanelin opinnäytetyölle ja jopa hänkin odottaa Tanelin tuotosta varovaisen positiivisella asenteella. Jenna on yleiseltä elämänasenteeltaan varsin voimakkaasti oikeistolainen, eikä hänellä riitä myötätuntoa hitaammille ja heikommille yksilöille. 
 
   * Arvo: Vahva tahto. Tuomari. Positiivisella sanalla painoa.
 
