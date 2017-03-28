@@ -53,10 +53,10 @@ Toista seuraavat testiaskeleet
 
 ### Testin lopputilanne (End-State)
 
-
+Selainten välillä ei ilmene eroja.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS 
+PASS Selainten välillä ei ilmene eroja... paitsi IE:lle voi hieman madaltaa rimaa.
 
-FAIL 
+FAIL Selainten välillä ilmenee eroja.
