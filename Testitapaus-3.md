@@ -44,6 +44,7 @@ Toista seuraavat testiaskeleet
 ### Huomioitava testin aikana
 
  * *Huomioi:* Testaajan tulee muistaa 5. testiaskelen jälkeen palata takaisin ensimmäiselle askeleelle niin kauan, kunnes kaikki sivuston sivut on käyty läpi.
+ * *Huomioi:* Kaikki sivut, mukaanlukien latauksen tai arvioinnin epäonnistumisesta raportoiva sivu, tulee tarkastaa.
 
 ### Testin lopputilanne (End-State)
 
