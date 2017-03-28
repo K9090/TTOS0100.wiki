@@ -4,6 +4,10 @@
 
 Arviointijärjestelmän tulee olla jämptisti ja kaikille peruskäyttäjille tasapuolisesti suojattu. Siksi salasanoja ei anneta käyttäjien määriteltäviksi, vaan ne generoidaan käyttäjätiliä aktivoitaessa.
 
+### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+
+* [Use Case 2](https://github.com/K9090/TTOS0100/wiki/Use-Case-2)
+
 ### Mahdolliset käyttäjätarinat (User Storys)
 
 * Käyttäjänä (opiskelija, arvioija) haluan etteivät ulkopuoliset pääse käsiksi arviointeihin ja palveluun ladattuihin tiedostoihin.
