@@ -57,6 +57,6 @@ Selainten välillä ei ilmene eroja.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Selainten välillä ei ilmene eroja... paitsi IE:lle voi hieman madaltaa rimaa.
+PASS: Selainten välillä ei ilmene eroja... paitsi IE:lle voi hieman madaltaa rimaa.
 
-FAIL Selainten välillä ilmenee eroja.
+FAIL: Selainten välillä ilmenee eroja.
