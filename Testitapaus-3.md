@@ -52,6 +52,6 @@ Arviontisivuston kaikki sivut näkyivät molemmilla kielillä oikein. Oikeinkirj
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS ...lukee tuossa lopputilanteen kuvauksessa.
+PASS: ...lukee tuossa lopputilanteen kuvauksessa.
 
-FAIL Teksti hirveää luettavaa/ymmärryksen ulkopuolelle putoavaa. Sivuston elementit/toiminnot rikkoutuneet vain jommalla kummalla kielellä.
+FAIL: Teksti hirveää luettavaa/ymmärryksen ulkopuolelle putoavaa. Sivuston elementit/toiminnot rikkoutuneet vain jommalla kummalla kielellä.
