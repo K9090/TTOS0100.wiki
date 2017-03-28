@@ -1,6 +1,6 @@
 ## Hyökkäys TET-järjestelmään
 
-Random Asshat yrittää kaapata tietoja TET-järjestelmästä puhtaasti kiksien vuoksi.
+[Random Asshat](https://github.com/K9090/TTOS0100/wiki/Profiili-6) yrittää kaapata tietoja TET-järjestelmästä puhtaasti kiksien vuoksi.
 
 ### Laatija
 
@@ -21,7 +21,7 @@ Random Asshat yrittää kaapata tietoja TET-järjestelmästä puhtaasti kiksien 
 
 ### Esitiedot/ehdot	
 
-  * Random Asshatilla on perjantai-iltana tylsää ja liikaa energiajuomaa. Satunnainen hyökkäys johonkin palveluun urkintatarkoituksissa tuntuu hyvältä idealta. Voittajaksi selviää hyökkäys JAMK:in TET-palveluun.
+  * [Random Asshatilla](https://github.com/K9090/TTOS0100/wiki/Profiili-6) on perjantai-iltana tylsää ja liikaa energiajuomaa. Satunnainen hyökkäys johonkin palveluun urkintatarkoituksissa tuntuu hyvältä idealta. Voittajaksi valikoituu hyökkäys JAMK:in TET-palveluun.
 
 ### Käyttötapauksen kuvaus
 
@@ -41,7 +41,7 @@ Random Asshat yrittää kaapata tietoja TET-järjestelmästä puhtaasti kiksien 
 	
 ### Lopputulos	
 
-No more mr. Random Asshat.
+No more [mr. Random Asshat](https://github.com/K9090/TTOS0100/wiki/Profiili-6).
 
 ### Muut vaatimukset
 | Vaatimustunnus | Vaatimuksen kuvaus |
