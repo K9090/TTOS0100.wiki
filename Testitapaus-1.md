@@ -23,7 +23,7 @@ Varmistaa salasanan murtovarmuus vs. 'Dictionary'- hyökkäys.
   * Vaatimus: [FUN006]() Jos salasana syötetään väärin 3 kertaa 5 min sisään, ylläpitäjälle sposti
   * Vaatimus: [FUN007]() Jos salasana syötetään väärin 3 kertaa 5 min sisään, parin tunnin IP-banni
   * Vaatimus: [FUN008]() Toisen tunnuksilla ei voi kirjautua järjestelmään
-  * Ominaisuus: [Käyttökielen vaihto](https://github.com/K9090/TTOS0100/wiki/K%C3%A4ytt%C3%B6kielen-vaihto)
+  * Ominaisuus: [Suojaus](https://github.com/K9090/TTOS0100/wiki/Suojaus)
 
 ### Alkutilanne (Pre-state): 
 
