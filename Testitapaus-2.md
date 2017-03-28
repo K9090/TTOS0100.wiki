@@ -24,6 +24,7 @@ Varmistaa kirjautumisen toimivuus.
   * Vaatimus: [FUN008]() Toisen tunnuksilla ei voi kirjautua järjestelmään
   * VAatimus: [FUN009]() Järjestelmän pitää pystyä hakemaan opiskelijan ID:n perusteella hänen loput tietonsa
   * Vaatimus: [PER001]() Opiskelijan tiedot tulee kirjautumisen yhteydessä löytyä ja kyetä näyttämään alle sekunnissa, olettaen etteivät nettiyhteydet takkua
+  * Ominaisuus: [Kirjautuminen](https://github.com/K9090/TTOS0100/wiki/Kirjautuminen)
 
 ### Alkutilanne (Pre-state): 
 
