@@ -96,7 +96,7 @@ Hakamäki Timo. Opiskelija
 1. [Murtautuminen järjestelmään](https://github.com/K9090/TTOS0100/wiki/Testitapaus-1)
 2. [Kirjautuminen TET-järjestelmään](https://github.com/K9090/TTOS0100/wiki/Testitapaus-2)
 3. [Käyttökielen vaihtaminen](https://github.com/K9090/TTOS0100/wiki/Testitapaus-3)
-4. [Tietojen lataaminen palvelimelle]](https://github.com/K9090/TTOS0100/wiki/Testitapaus-4)
+4. [Tietojen lataaminen palvelimelle](https://github.com/K9090/TTOS0100/wiki/Testitapaus-4)
 5. [Palvelun käyttö eri selaimilla](https://github.com/K9090/TTOS0100/wiki/Testitapaus-5)
 
 ### MockUp-prototyyppi
